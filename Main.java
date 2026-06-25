@@ -65,10 +65,10 @@ public class Main
 		expireYear = 2022;
 		
 		//additional variables to help cleanup long print's below
-		uscisNum = uscisNum1 + "-" + uscisNum2 + "-" + uscisNum3;
-		dateOfBirth = birthDay + " " + birthMonth + " " + birthYear;
-		validDate = validMonth + "/" + validDay + "/" + validYear;
-		expireDate = expireMonth + "/" + expireDay + "/" + expireYear;
+		uscisNum = String.format("%03d-%03d-%03d", uscisNum1, uscisNum2, uscisNum3);
+		dateOfBirth = String.format("%02d %s %d", birthDay, birthMonth, birthYear);
+		validDate = String.format("%02d/%02d/%d", validMonth, validDay, validYear);
+		expireDate = String.format("%02d/%02d/%d", expireMonth, expireDay, expireYear);
 		
 		//INPUT + CALCULATION SECTION
 		//N/A
