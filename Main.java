@@ -96,8 +96,8 @@ public class Main
 		System.out.printf("║%s%-15s%-30s║%n", ASCII_ART_8, LABEL_BIRTH_DATE, LABEL_SEX);
 		System.out.printf("║%s%-15s%-30s║%n", ASCII_ART_9, dateOfBirth, sex);
 
-		System.out.printf("║%25s%-20s%-25s║%n", "", LABEL_VALID_DATE, validDate);
-		System.out.printf("║%25s%-20s%-25s║%n", "", LABEL_EXPIRE_DATE, expireDate);
+		System.out.printf("║%25s%-15s%-30s║%n", "", LABEL_VALID_DATE, validDate);
+		System.out.printf("║%25s%-15s%-30s║%n", "", LABEL_EXPIRE_DATE, expireDate);
 
 		System.out.printf("║%s%32s%-16s║%n", ASCII_CREDIT, LABEL_REENTRY_DISCLAIMER, "");
 		System.out.println("╚══════════════════════════════════════════════════════════════════════╝");
